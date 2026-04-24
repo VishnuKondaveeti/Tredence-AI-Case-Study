@@ -1,0 +1,11 @@
+# Core dependencies
+torch
+torchvision
+matplotlib
+numpy
+
+# API dependencies (optional - for inference server)
+fastapi
+uvicorn
+python-multipart
+pillow
